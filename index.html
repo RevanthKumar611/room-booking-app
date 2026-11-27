@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Booking Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Room Booking System</h1>
+        <p>Find and book your perfect room</p>
+    </header>
+
+    <main>
+        <section class="booking-form">
+            <h2>Book a Room</h2>
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="room">Select Room</label>
+            <select id="room">
+                <option value="Conference Room">Conference Room</option>
+                <option value="Meeting Room">Meeting Room</option>
+                <option value="Training Room">Training Room</option>
+            </select>
+
+            <button onclick="bookRoom()">Book Room</button>
+            <p id="message"></p>
+        </section>
+
+        <section>
+            <h2>Room Availability</h2>
+            <div id="rooms"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
