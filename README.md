@@ -1,3 +1,3 @@
 # Room Booking Application
 
-Develop branch version
+Resolved merge conflict
