@@ -39,8 +39,7 @@ function bookRoom() {
     }
 
     room.booked = true;
-    message.textContent = `${selectedRoom} booked successfully for ${name}!`;
-
+    message.textContent = `Congratulations ${name}! Your room is booked.`;
     displayRooms();
 }
 
